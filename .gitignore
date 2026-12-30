@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+# Generated output and local material
+build/
+dist/
+out/
+roms/
+assets-local/
+reference-local/
+*.gba
+*.gb
+*.gbc
+*.sav
+*.state
+*.zip
+*.exe
+*.dll
+*.pyd
+*.xlsx
+*.xlsm
