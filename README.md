@@ -26,4 +26,8 @@ A demonstração [Just a Spreadsheet — Pokémon FireRed](https://justaspreadsh
 
 Não versionar ROMs comerciais, músicas, sprites, dados de jogos, executáveis de terceiros nem distribuições sem autorização de redistribuição. As dependências deverão ser instaladas de fontes oficiais e respeitar suas licenças. Não executar binários desconhecidos. A referência visual de 240 × 160 não implica compatibilidade com jogos GBA.
 
-Estado inicial: documentação e delimitação de escopo. Ainda não existe motor jogável nem integração COM implementada.
+## Protótipo de emulação (primeiro lote)
+
+O módulo `gba_excel_lab` executa ROMs locais com o núcleo mGBA Libretro e exporta um quadro real em XLSX. A demonstração homebrew silenciosa, gerada a partir de código original, verifica os quatro cantos e a resposta ao botão A. Consulte [os comandos e limites do protótipo](docs/prototipo-emulacao.md).
+
+Validação inicial: Linux, mGBA 0.10.5, 38.400 células reais por quadro. Renderização contínua, entrada de teclado e COM no Excel desktop ainda não estão implementados.
